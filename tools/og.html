@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>OGP画像のもと（1200x630）</title>
+<!-- SNSにリンクを貼ったときに出るカード画像のもと。
+     ブラウザで 1200x630 にして丸ごとスクリーンショットを撮り、og.jpg として保存する。 -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    font-family: "M PLUS Rounded 1c", sans-serif;
+    color: #fff;
+    background:
+      radial-gradient(760px 520px at 88% -12%, rgba(255, 210, 63, .30) 0%, transparent 62%),
+      radial-gradient(620px 460px at -8% 108%, rgba(61, 110, 230, .55) 0%, transparent 58%),
+      linear-gradient(135deg, #14307a 0%, #0d1f52 100%);
+    padding: 54px 64px;
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .top { display: flex; align-items: center; gap: 22px; }
+  .kicker { font-size: 19px; font-weight: 900; letter-spacing: .20em; color: #ffd23f; }
+  h1 { font-size: 66px; font-weight: 900; line-height: 1.12; letter-spacing: .01em; }
+  h1 .y { color: #ffd23f; }
+  .lead { font-size: 26px; font-weight: 700; color: #d7e1ff; margin-top: 20px; line-height: 1.55; }
+  .tiles { display: flex; gap: 12px; }
+  .t {
+    font-size: 22px; font-weight: 800; padding: 12px 18px; border-radius: 12px;
+    background: rgba(255, 255, 255, .13); border: 1px solid rgba(255, 255, 255, .22); color: #e9efff;
+  }
+  .t.hit { background: #4cbb63; border-color: #4cbb63; color: #fff; }
+  .t.acc { background: #ffd23f; border-color: #ffd23f; color: #1a1400; }
+  .foot { display: flex; align-items: flex-end; justify-content: space-between; }
+  .url { font-size: 25px; font-weight: 800; color: #aebeea; letter-spacing: .01em; }
+  .vs { font-size: 25px; font-weight: 800; color: #fff; background: rgba(255, 255, 255, .14); border: 1px solid rgba(255, 255, 255, .25); padding: 12px 22px; border-radius: 999px; }
+</style>
+</head>
+<body>
+
+  <div>
+    <div class="top">
+      <svg width="76" height="76" viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="32" r="30" fill="#0d1f52"/>
+        <rect x="11" y="18" width="42" height="28" rx="6" fill="#fff6e0"/>
+        <g fill="#102a5c" opacity=".15"><rect x="25" y="18" width="1.4" height="28"/><rect x="37.6" y="18" width="1.4" height="28"/></g>
+        <g fill="#e23b22">
+          <path d="M0 0H9L4.5 16H1L5.5 4H0Z" transform="translate(14.5 24)"/>
+          <path d="M0 0H9L4.5 16H1L5.5 4H0Z" transform="translate(27.3 24)"/>
+          <path d="M0 0H9L4.5 16H1L5.5 4H0Z" transform="translate(40.1 24)"/>
+        </g>
+      </svg>
+      <div class="kicker">SMART PACHISLOT MACHINE GUESSER</div>
+    </div>
+    <h1 style="margin-top:26px">スマスロの機種を<br><span class="y">スペックのヒント</span>から当てよう</h1>
+    <p class="lead">タイプ・メーカー・導入年・純増・コイン単価…<br>7つのヒントで絞り込む推理ゲーム</p>
+  </div>
+
+  <div class="tiles">
+    <span class="t hit">タイプ AT</span>
+    <span class="t">メーカー ✕</span>
+    <span class="t">導入年 ▲</span>
+    <span class="t">通常純増 ▼</span>
+    <span class="t acc">コイン単価 ▼</span>
+    <span class="t">コイン持ち ▲</span>
+  </div>
+
+  <div class="foot">
+    <div class="url">so-sons.github.io/smaslo-guesser-open</div>
+    <div class="vs">🎰 ひとりでも・友達と対戦でも</div>
+  </div>
+
+</body>
+</html>
